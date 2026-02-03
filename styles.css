@@ -1,0 +1,23 @@
+/* COLLADO JOHN FRANK || 24-5631-717 */
+@import url(https://fonts.google.com/specimen/Libre+Baskerville);
+*{
+    background-color: black
+}
+h1{
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+}
+p{
+    text-align: center;
+    color: white;
+}
+.container{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+img{
+    width: 100%;
+    border: 5px solid #ffff;
+}
