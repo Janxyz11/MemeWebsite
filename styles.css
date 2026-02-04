@@ -1,5 +1,4 @@
 /* COLLADO JOHN FRANK || 24-5631-717 */
-@import url(https://fonts.google.com/specimen/Libre+Baskerville);
 *{
     background-color: black
 }
@@ -7,6 +6,8 @@ h1{
     color: white;
     text-align: center;
     text-transform: uppercase;
+    font-family: 'Libre Baskerville';
+    background-color: black;
 }
 p{
     text-align: center;
